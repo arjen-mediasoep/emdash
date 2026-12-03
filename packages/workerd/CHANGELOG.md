@@ -1,5 +1,12 @@
 # @emdash-cms/sandbox-workerd
 
+## 0.9.10
+
+### Patch Changes
+
+- Updated dependencies [[`138d3b6`](https://github.com/emdash-cms/emdash/commit/138d3b67c5088c38236830c66ab9cef6b272013f)]:
+  - emdash@1.7.1
+
 <!-- emdash-changelog-archive: ./changelog/0.1.11-to-0.2.0.md -->
 
 ## 0.9.9

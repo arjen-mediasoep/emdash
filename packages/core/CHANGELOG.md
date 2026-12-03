@@ -1,5 +1,16 @@
 # emdash
 
+## 1.7.1
+
+### Patch Changes
+
+- [#4917](https://github.com/emdash-cms/emdash/pull/4917) [`138d3b6`](https://github.com/emdash-cms/emdash/commit/138d3b67c5088c38236830c66ab9cef6b272013f) Thanks [@swissky](https://github.com/swissky)! - Speeds up content saves, including admin autosave, on collections with revisions. Also fixes a save with a stale `_rev` that could store its draft over a schedule or unschedule landing at the same moment; it now returns `CONFLICT`.
+- Updated dependencies [[`879b55b`](https://github.com/emdash-cms/emdash/commit/879b55b91ff8a2b5da43832599f22ee754c18791), [`043c7c4`](https://github.com/emdash-cms/emdash/commit/043c7c4c3d8302e735af783d09995c2c847db8c3), [`5f8addc`](https://github.com/emdash-cms/emdash/commit/5f8addc14bb60f786dda729fa4cda5233720825d), [`377df25`](https://github.com/emdash-cms/emdash/commit/377df257ac6e1ae376441b95eed9a817a12e8eb3)]:
+  - @emdash-cms/admin@1.7.1
+  - @emdash-cms/auth@1.7.1
+  - @emdash-cms/blocks@1.7.1
+  - @emdash-cms/gutenberg-to-portable-text@1.7.1
+
 ## 1.7.0
 
 ### Minor Changes
